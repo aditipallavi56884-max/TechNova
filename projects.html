@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | TechNova Solutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <div class="logo">TechNova</div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="projects.html" class="active">Projects</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+</header>
+
+
+<main class="projects-page">
+
+    <div class="projects-heading">
+        <p class="tagline">OUR WORK</p>
+
+        <h1>Projects That Make an Impact.</h1>
+
+        <p>
+            Explore some of the digital solutions we've created
+            for modern businesses.
+        </p>
+    </div>
+
+
+    <div class="project-filters">
+        <button class="filter-btn active" onclick="filterProjects('all')">
+            All
+        </button>
+
+        <button class="filter-btn" onclick="filterProjects('web')">
+            Web
+        </button>
+
+        <button class="filter-btn" onclick="filterProjects('software')">
+            Software
+        </button>
+
+        <button class="filter-btn" onclick="filterProjects('mobile')">
+            Mobile
+        </button>
+    </div>
+
+
+    <div class="projects-grid">
+
+        <div class="project-card" data-category="web">
+
+            <div class="project-image project-one">
+                🌐
+            </div>
+
+            <div class="project-content">
+                <span>WEB DEVELOPMENT</span>
+
+                <h2>Restaurant Website</h2>
+
+                <p>
+                    A modern responsive website designed to help
+                    a restaurant showcase its menu and services.
+                </p>
+
+                <a href="restaurant.html">View Project →</a>
+            </div>
+
+        </div>
+
+
+        <div class="project-card" data-category="software">
+
+            <div class="project-image project-two">
+                💻
+            </div>
+
+            <div class="project-content">
+                <span>SOFTWARE</span>
+
+                <h2>Business Management System</h2>
+
+                <p>
+                    A simple digital platform designed to organize
+                    business operations and improve productivity.
+                </p>
+
+                <a href="business.html">View Project →</a>
+            
+            </div>
+
+        </div>
+
+
+        <div class="project-card" data-category="mobile">
+
+            <div class="project-image project-three">
+                📱
+            </div>
+
+            <div class="project-content">
+                <span>MOBILE APP</span>
+
+                <h2>Fitness Mobile App</h2>
+
+                <p>
+                    A user-friendly mobile application designed
+                    to help users manage their daily activities.
+                </p>
+
+                <a href="fitness.html">View Project →</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="project-card" data-category="web">
+
+            <div class="project-image project-four">
+                🛒
+            </div>
+
+            <div class="project-content">
+                <span>E-COMMERCE</span>
+
+                <h2>Online Store</h2>
+
+                <p>
+                    A clean e-commerce platform designed for
+                    browsing products and managing online orders.
+                </p>
+
+                <a href="store.html">View Project →</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+<footer>
+
+    <div class="footer-logo">TechNova</div>
+
+    <p>
+        Building smarter digital solutions for modern businesses.
+    </p>
+
+    <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+        <a href="javascript:void(0)">Instagram</a>
+        <a href="javascript:void(0)">LinkedIn</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 TechNova Solutions. All rights reserved.
+    </p>
+
+</footer>
+
+
+<script>
+
+function filterProjects(category) {
+
+    const projects = document.querySelectorAll(".project-card");
+    const buttons = document.querySelectorAll(".filter-btn");
+
+    buttons.forEach(button => {
+        button.classList.remove("active");
+    });
+
+    event.target.classList.add("active");
+
+    projects.forEach(project => {
+
+        if (category === "all" ||
+            project.dataset.category === category) {
+
+            project.style.display = "block";
+
+        } else {
+
+            project.style.display = "none";
+
+        }
+
+    });
+
+}
+
+</script>
+
+</body>
+</html>
